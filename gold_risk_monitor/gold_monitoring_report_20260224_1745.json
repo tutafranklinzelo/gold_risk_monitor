@@ -1,0 +1,112 @@
+[
+  {
+    "time": "17:45:00",
+    "price": 2350.0,
+    "news": "市场平稳运行，技术面保持中性",
+    "sentiment": 0.0,
+    "risk_level": "low",
+    "risk_score": 0.14,
+    "should_stop": false,
+    "recommendation": "✅ 低风险！市场相对稳定，可正常交易"
+  },
+  {
+    "time": "17:46:00",
+    "price": 2351.2,
+    "news": "亚洲市场收盘，交易量有所减少",
+    "sentiment": 0.0,
+    "risk_level": "low",
+    "risk_score": 0.15,
+    "should_stop": false,
+    "recommendation": "✅ 低风险！市场相对稳定，可正常交易"
+  },
+  {
+    "time": "17:47:00",
+    "price": 2352.5,
+    "news": "美元指数小幅震荡，黄金价格平稳",
+    "sentiment": 0.0,
+    "risk_level": "low",
+    "risk_score": 0.14,
+    "should_stop": false,
+    "recommendation": "✅ 低风险！市场相对稳定，可正常交易"
+  },
+  {
+    "time": "17:48:00",
+    "price": 2353.8,
+    "news": "市场等待美国市场开盘，情绪谨慎",
+    "sentiment": -0.1,
+    "risk_level": "low",
+    "risk_score": 0.2,
+    "should_stop": false,
+    "recommendation": "✅ 低风险！市场相对稳定，可正常交易"
+  },
+  {
+    "time": "17:49:00",
+    "price": 2355.3,
+    "news": "技术分析显示黄金在2360附近存在阻力",
+    "sentiment": -0.2,
+    "risk_level": "low",
+    "risk_score": 0.25,
+    "should_stop": false,
+    "recommendation": "✅ 低风险！市场相对稳定，可正常交易"
+  },
+  {
+    "time": "17:50:00",
+    "price": 2357.0,
+    "news": "突发新闻：中东地区紧张局势升级",
+    "sentiment": -0.85,
+    "risk_level": "extreme",
+    "risk_score": 0.78,
+    "should_stop": true,
+    "recommendation": "🛑 高风险！建议停止新交易，谨慎持有现有仓位"
+  },
+  {
+    "time": "17:51:00",
+    "price": 2368.5,
+    "news": "避险情绪飙升，黄金快速拉升",
+    "sentiment": -0.9,
+    "risk_level": "extreme",
+    "risk_score": 0.82,
+    "should_stop": true,
+    "recommendation": "🛑 极高风险！建议立即停止所有交易，关注市场动态"
+  },
+  {
+    "time": "17:52:00",
+    "price": 2375.2,
+    "news": "市场传闻美联储将召开紧急会议",
+    "sentiment": -0.92,
+    "risk_level": "extreme",
+    "risk_score": 0.85,
+    "should_stop": true,
+    "recommendation": "🛑 极高风险！建议立即停止所有交易，关注市场动态"
+  },
+  {
+    "time": "17:53:00",
+    "price": 2382.8,
+    "news": "多国呼吁外交解决，市场情绪略有缓和",
+    "sentiment": -0.6,
+    "risk_level": "high",
+    "risk_score": 0.65,
+    "should_stop": false,
+    "recommendation": "⚠️ 中等风险！建议控制仓位，设置严格止损"
+  },
+  {
+    "time": "17:54:00",
+    "price": 2378.5,
+    "news": "市场消化消息，波动有所收敛",
+    "sentiment": -0.5,
+    "risk_level": "medium",
+    "risk_score": 0.58,
+    "should_stop": false,
+    "recommendation": "⚠️ 中等风险！建议控制仓位，设置严格止损"
+  },
+  {
+    "time": "17:55:00",
+    "price": 2375.0,
+    "news": "尾盘整理，投资者等待更多指引",
+    "sentiment": -0.3,
+    "risk_level": "low",
+    "risk_score": 0.35,
+    "should_stop": false,
+    "recommendation": "⚠️ 中等风险！建议谨慎交易，控制仓位"
+  }
+]

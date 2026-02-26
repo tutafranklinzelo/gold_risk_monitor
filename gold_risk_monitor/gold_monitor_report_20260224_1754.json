@@ -1,0 +1,112 @@
+[
+  {
+    "timestamp": "2026-02-24T17:44:18.132081",
+    "time_display": "17:44:18",
+    "market_price": 2350.0,
+    "sentiment": 0.0,
+    "risk_level": "low",
+    "risk_score": 0.14,
+    "should_stop": false,
+    "recommendation": "✅ 低风险！可正常交易",
+    "news_title": "市场平稳运行"
+  },
+  {
+    "timestamp": "2026-02-24T17:45:18.192242",
+    "time_display": "17:45:18",
+    "market_price": 2350.0,
+    "sentiment": 0.0,
+    "risk_level": "low",
+    "risk_score": 0.14,
+    "should_stop": false,
+    "recommendation": "✅ 低风险！可正常交易",
+    "news_title": "市场平稳运行"
+  },
+  {
+    "timestamp": "2026-02-24T17:46:18.251539",
+    "time_display": "17:46:18",
+    "market_price": 2350.0,
+    "sentiment": 0.0,
+    "risk_level": "low",
+    "risk_score": 0.14,
+    "should_stop": false,
+    "recommendation": "✅ 低风险！可正常交易",
+    "news_title": "市场平稳运行"
+  },
+  {
+    "timestamp": "2026-02-24T17:47:18.311535",
+    "time_display": "17:47:18",
+    "market_price": 2350.0,
+    "sentiment": 0.0,
+    "risk_level": "low",
+    "risk_score": 0.14,
+    "should_stop": false,
+    "recommendation": "✅ 低风险！可正常交易",
+    "news_title": "市场平稳运行"
+  },
+  {
+    "timestamp": "2026-02-24T17:48:18.367987",
+    "time_display": "17:48:18",
+    "market_price": 2350.0,
+    "sentiment": 0.0,
+    "risk_level": "low",
+    "risk_score": 0.14,
+    "should_stop": false,
+    "recommendation": "✅ 低风险！可正常交易",
+    "news_title": "市场平稳运行"
+  },
+  {
+    "timestamp": "2026-02-24T17:49:18.427320",
+    "time_display": "17:49:18",
+    "market_price": 2350.0,
+    "sentiment": 0.0,
+    "risk_level": "low",
+    "risk_score": 0.14,
+    "should_stop": false,
+    "recommendation": "✅ 低风险！可正常交易",
+    "news_title": "市场平稳运行"
+  },
+  {
+    "timestamp": "2026-02-24T17:50:18.485348",
+    "time_display": "17:50:18",
+    "market_price": 2350.0,
+    "sentiment": 0.0,
+    "risk_level": "low",
+    "risk_score": 0.14,
+    "should_stop": false,
+    "recommendation": "✅ 低风险！可正常交易",
+    "news_title": "市场平稳运行"
+  },
+  {
+    "timestamp": "2026-02-24T17:51:18.545346",
+    "time_display": "17:51:18",
+    "market_price": 2350.0,
+    "sentiment": 0.0,
+    "risk_level": "low",
+    "risk_score": 0.14,
+    "should_stop": false,
+    "recommendation": "✅ 低风险！可正常交易",
+    "news_title": "市场平稳运行"
+  },
+  {
+    "timestamp": "2026-02-24T17:52:18.585142",
+    "time_display": "17:52:18",
+    "market_price": 2350.0,
+    "sentiment": 0.0,
+    "risk_level": "low",
+    "risk_score": 0.14,
+    "should_stop": false,
+    "recommendation": "✅ 低风险！可正常交易",
+    "news_title": "市场平稳运行"
+  },
+  {
+    "timestamp": "2026-02-24T17:53:18.645062",
+    "time_display": "17:53:18",
+    "market_price": 2350.0,
+    "sentiment": 0.0,
+    "risk_level": "low",
+    "risk_score": 0.14,
+    "should_stop": false,
+    "recommendation": "✅ 低风险！可正常交易",
+    "news_title": "市场平稳运行"
+  }
+]

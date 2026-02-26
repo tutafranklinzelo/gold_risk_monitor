@@ -1,0 +1,39 @@
+配置加载失败: 3 validation errors for Settings
+host
+  Extra inputs are not permitted [type=extra_forbidden, input_value='0.0.0.0', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+port
+  Extra inputs are not permitted [type=extra_forbidden, input_value='8000', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+debug
+  Extra inputs are not permitted [type=extra_forbidden, input_value='true', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/extra_forbidden
+📊 开始生成2026-02-24 03:00-18:00黄金舆情监测日志
+================================================================================
+03:00 | $2370.71 | 情绪:+0.00 | 事件:0.20 | 风险:0.15 | ✅ CONTINUE
+04:00 | $2381.45 | 情绪:+0.00 | 事件:0.20 | 风险:0.15 | ✅ CONTINUE
+05:00 | $2309.72 | 情绪:+0.00 | 事件:0.20 | 风险:0.15 | ✅ CONTINUE
+06:00 | $2344.67 | 情绪:+1.00 | 事件:0.40 | 风险:0.67 | ✅ CONTINUE
+07:00 | $2324.61 | 情绪:+1.00 | 事件:0.40 | 风险:0.67 | ✅ CONTINUE
+08:00 | $2375.89 | 情绪:+1.00 | 事件:0.40 | 风险:0.67 | ✅ CONTINUE
+09:00 | $2393.16 | 情绪:+0.00 | 事件:0.60 | 风险:0.27 | ✅ CONTINUE
+10:00 | $2379.39 | 情绪:+0.00 | 事件:0.60 | 风险:0.27 | ✅ CONTINUE
+11:00 | $2359.66 | 情绪:+0.00 | 事件:0.60 | 风险:0.27 | ✅ CONTINUE
+12:00 | $2381.72 | 情绪:+0.00 | 事件:0.30 | 风险:0.18 | ✅ CONTINUE
+13:00 | $2322.04 | 情绪:+0.00 | 事件:0.30 | 风险:0.18 | ✅ CONTINUE
+14:00 | $2390.33 | 情绪:+0.00 | 事件:0.30 | 风险:0.18 | ✅ CONTINUE
+15:00 | $2340.67 | 情绪:+0.00 | 事件:0.70 | 风险:0.30 | ✅ CONTINUE
+16:00 | $2375.17 | 情绪:+0.00 | 事件:0.70 | 风险:0.30 | ✅ CONTINUE
+17:00 | $2384.69 | 情绪:+0.00 | 事件:0.70 | 风险:0.30 | ✅ CONTINUE
+18:00 | $2347.54 | 情绪:+0.00 | 事件:0.70 | 风险:0.30 | ✅ CONTINUE
+
+📁 日志已保存到: gold_monitoring_log_2026-02-24.json
+
+📈 2026-02-24 黄金舆情监测总结报告
+================================================================================
+监测时段: 03:00 - 18:00 (共16小时)
+平均风险评分: 0.31
+最高风险评分: 0.67 (建议停止交易)
+最低风险评分: 0.15 (安全交易)
+建议停止交易时段: 0小时 (0.0%)
+主要风险因素: 地缘政治紧张、美联储政策不确定性、经济数据波动

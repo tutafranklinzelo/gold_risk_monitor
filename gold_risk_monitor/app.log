@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/home/admin/openclaw/workspace/gold_risk_monitor/main.py", line 6, in <module>
+    from config import settings
+  File "/home/admin/openclaw/workspace/gold_risk_monitor/config.py", line 4, in <module>
+    from pydantic_settings import BaseSettings
+ModuleNotFoundError: No module named 'pydantic_settings'

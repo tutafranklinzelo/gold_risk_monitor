@@ -1,0 +1,201 @@
+[
+  {
+    "timestamp": "2026-02-24T03:00:00",
+    "market_price": 2370.7143742263456,
+    "sentiment_score": 0.0,
+    "event_impact": 0.2,
+    "risk_score": 0.15,
+    "stop_trading": false,
+    "news_summary": [
+      "亚洲市场开盘前",
+      "美元指数小幅波动"
+    ]
+  },
+  {
+    "timestamp": "2026-02-24T04:00:00",
+    "market_price": 2381.450652890115,
+    "sentiment_score": 0.0,
+    "event_impact": 0.2,
+    "risk_score": 0.15,
+    "stop_trading": false,
+    "news_summary": [
+      "亚洲市场开盘前",
+      "美元指数小幅波动"
+    ]
+  },
+  {
+    "timestamp": "2026-02-24T05:00:00",
+    "market_price": 2309.7177126987053,
+    "sentiment_score": 0.0,
+    "event_impact": 0.2,
+    "risk_score": 0.15,
+    "stop_trading": false,
+    "news_summary": [
+      "亚洲市场开盘前",
+      "美元指数小幅波动"
+    ]
+  },
+  {
+    "timestamp": "2026-02-24T06:00:00",
+    "market_price": 2344.6747537845195,
+    "sentiment_score": 1.0,
+    "event_impact": 0.4,
+    "risk_score": 0.67,
+    "stop_trading": false,
+    "news_summary": [
+      "欧洲经济数据发布",
+      "地缘政治关注"
+    ]
+  },
+  {
+    "timestamp": "2026-02-24T07:00:00",
+    "market_price": 2324.6052252118334,
+    "sentiment_score": 1.0,
+    "event_impact": 0.4,
+    "risk_score": 0.67,
+    "stop_trading": false,
+    "news_summary": [
+      "欧洲经济数据发布",
+      "地缘政治关注"
+    ]
+  },
+  {
+    "timestamp": "2026-02-24T08:00:00",
+    "market_price": 2375.889366190425,
+    "sentiment_score": 1.0,
+    "event_impact": 0.4,
+    "risk_score": 0.67,
+    "stop_trading": false,
+    "news_summary": [
+      "欧洲经济数据发布",
+      "地缘政治关注"
+    ]
+  },
+  {
+    "timestamp": "2026-02-24T09:00:00",
+    "market_price": 2393.159677213217,
+    "sentiment_score": 0.0,
+    "event_impact": 0.6,
+    "risk_score": 0.27,
+    "stop_trading": false,
+    "news_summary": [
+      "美联储官员讲话",
+      "美国经济数据",
+      "黄金ETF持仓"
+    ]
+  },
+  {
+    "timestamp": "2026-02-24T10:00:00",
+    "market_price": 2379.388873119753,
+    "sentiment_score": 0.0,
+    "event_impact": 0.6,
+    "risk_score": 0.27,
+    "stop_trading": false,
+    "news_summary": [
+      "美联储官员讲话",
+      "美国经济数据",
+      "黄金ETF持仓"
+    ]
+  },
+  {
+    "timestamp": "2026-02-24T11:00:00",
+    "market_price": 2359.6633078966474,
+    "sentiment_score": 0.0,
+    "event_impact": 0.6,
+    "risk_score": 0.27,
+    "stop_trading": false,
+    "news_summary": [
+      "美联储官员讲话",
+      "美国经济数据",
+      "黄金ETF持仓"
+    ]
+  },
+  {
+    "timestamp": "2026-02-24T12:00:00",
+    "market_price": 2381.718900409473,
+    "sentiment_score": 0.0,
+    "event_impact": 0.3,
+    "risk_score": 0.18,
+    "stop_trading": false,
+    "news_summary": [
+      "午后交易清淡",
+      "技术面分析"
+    ]
+  },
+  {
+    "timestamp": "2026-02-24T13:00:00",
+    "market_price": 2322.0447055233954,
+    "sentiment_score": 0.0,
+    "event_impact": 0.3,
+    "risk_score": 0.18,
+    "stop_trading": false,
+    "news_summary": [
+      "午后交易清淡",
+      "技术面分析"
+    ]
+  },
+  {
+    "timestamp": "2026-02-24T14:00:00",
+    "market_price": 2390.333536011724,
+    "sentiment_score": 0.0,
+    "event_impact": 0.3,
+    "risk_score": 0.18,
+    "stop_trading": false,
+    "news_summary": [
+      "午后交易清淡",
+      "技术面分析"
+    ]
+  },
+  {
+    "timestamp": "2026-02-24T15:00:00",
+    "market_price": 2340.670552202737,
+    "sentiment_score": 0.0,
+    "event_impact": 0.7,
+    "risk_score": 0.3,
+    "stop_trading": false,
+    "news_summary": [
+      "欧洲市场收盘",
+      "美国盘中数据",
+      "突发新闻"
+    ]
+  },
+  {
+    "timestamp": "2026-02-24T16:00:00",
+    "market_price": 2375.173164652339,
+    "sentiment_score": 0.0,
+    "event_impact": 0.7,
+    "risk_score": 0.3,
+    "stop_trading": false,
+    "news_summary": [
+      "欧洲市场收盘",
+      "美国盘中数据",
+      "突发新闻"
+    ]
+  },
+  {
+    "timestamp": "2026-02-24T17:00:00",
+    "market_price": 2384.6897904225316,
+    "sentiment_score": 0.0,
+    "event_impact": 0.7,
+    "risk_score": 0.3,
+    "stop_trading": false,
+    "news_summary": [
+      "欧洲市场收盘",
+      "美国盘中数据",
+      "突发新闻"
+    ]
+  },
+  {
+    "timestamp": "2026-02-24T18:00:00",
+    "market_price": 2347.542944042701,
+    "sentiment_score": 0.0,
+    "event_impact": 0.7,
+    "risk_score": 0.3,
+    "stop_trading": false,
+    "news_summary": [
+      "欧洲市场收盘",
+      "美国盘中数据",
+      "突发新闻"
+    ]
+  }
+]
